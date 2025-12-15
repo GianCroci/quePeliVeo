@@ -19,7 +19,7 @@ export function Movies({movies}){
                   />
 
 
-                  <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <div className="absolute inset-0 flex items-end mb-2 opacity-75 md:items-center md:mb-0 md:opacity-0 md:hover:opacity-100 justify-center transition-opacity duration-300">
                     <a
                       href={`https://www.justwatch.com/ar/buscar?q=${encodeURIComponent(movie.title)}`}
                       target="_blank"
